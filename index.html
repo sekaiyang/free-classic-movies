@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Free Classic Movies | 免费经典电影 — Watch public-domain classic films free</title>
-<meta name="description" content="35 classic public-domain films free to watch online: Chaplin, horror, film noir, Chinese classics, all from the Internet Archive (archive.org).">
+<meta name="description" content="37 classic public-domain films free to watch online: Chaplin, horror, film noir, Chinese classics, all from the Internet Archive (archive.org).">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -36,7 +36,7 @@
 
   <section class="intro">
     <h1 data-i18n="intro.h1">Free classic movies in the public domain — watch for free</h1>
-    <p data-i18n="intro.p">35 classic films, all from the Internet Archive (archive.org) and in the public domain — free to watch. Videos stream directly from the Internet Archive, not through this site's servers.</p>
+    <p data-i18n="intro.p">37 classic films, all from the Internet Archive (archive.org) and in the public domain — free to watch. Videos stream directly from the Internet Archive, not through this site's servers.</p>
   </section>
 
   <div class="toolbar">
@@ -113,7 +113,9 @@ var FILMS = [
   { t: "红侠 Red Heroine", y: 1929, c: "Chinese", u: "https://archive.org/download/red-heroine-1929/Red%20Heroine%20%281929%29.mp4", id: "red-heroine-1929" },
   { t: "大小黄天霸 Big and Little Wong Tin Bar", y: 1962, c: "Chinese", u: "https://archive.org/download/JackieChanFirstMovieBigAndLittleWongTinBar/Jackie%20Chan%20first%20movie%20-%20Big%20and%20Little%20Wong%20Tin%20Bar%20%E5%A4%A7%E5%B0%8F%E9%BB%83%E5%A4%A9%E9%9C%B8.mp4", id: "JackieChanFirstMovieBigAndLittleWongTinBar" },
   { t: "风云儿女 Children of Troubled Times", y: 1935, c: "Chinese", u: "https://archive.org/download/childrenoftroubledtimes/childrenoftroubledtimes.mp4", id: "childrenoftroubledtimes" },
-  { t: "怕老婆 Poor Daddy", y: 1929, c: "Chinese", u: "https://archive.org/download/poor-daddy-1929-four-tl-soundtrack/Poor%20Daddy%20%281929%29%20%28FourTL%20Soundtrack%29.mp4", id: "poor-daddy-1929-four-tl-soundtrack" }
+  { t: "怕老婆 Poor Daddy", y: 1929, c: "Chinese", u: "https://archive.org/download/poor-daddy-1929-four-tl-soundtrack/Poor%20Daddy%20%281929%29%20%28FourTL%20Soundtrack%29.mp4", id: "poor-daddy-1929-four-tl-soundtrack" },
+  { t: "小城之春 Spring in a Small Town", y: 1948, c: "Chinese", u: "https://archive.org/download/spring-in-a-small-town-chn/Spring%20in%20a%20Small%20Town%20%281948%29%20GBR%20BFI%20PAL%20DVD.mp4", id: "spring-in-a-small-town-chn" },
+  { t: "乌鸦与麻雀 Crows and Sparrows", y: 1949, c: "Chinese", u: "https://archive.org/download/crows-and-sparrows-chn/Crows%20and%20Sparrows%20%281949%29%20CHN%20Disk%20Kino%20Bluray.mp4", id: "crows-and-sparrows-chn" }
 ];
 
 var grid = document.getElementById("grid");
@@ -233,7 +235,7 @@ window.__onLangChange = function () {
   renderGrid();
 };
 
-// 支持直接打开某部影片：#watch-0 … #watch-34
+// 支持直接打开某部影片：#watch-0 … #watch-36
 (function () {
   var m = location.hash.match(/^#watch-(\d+)$/);
   if (m && FILMS[+m[1]]) openWatch(FILMS[+m[1]]);

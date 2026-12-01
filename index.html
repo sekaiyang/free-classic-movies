@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Free Classic Movies | 免费经典电影 — Watch public-domain classic films free</title>
-<meta name="description" content="37 classic public-domain films free to watch online: Chaplin, horror, film noir, Chinese classics, all from the Internet Archive (archive.org).">
+<meta name="description" content="46 classic public-domain films free to watch online: Chaplin, horror, film noir, Chinese classics, all from the Internet Archive (archive.org).">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -36,7 +36,7 @@
 
   <section class="intro">
     <h1 data-i18n="intro.h1">Free classic movies in the public domain — watch for free</h1>
-    <p data-i18n="intro.p">37 classic films, all from the Internet Archive (archive.org) and in the public domain — free to watch. Videos stream directly from the Internet Archive, not through this site's servers.</p>
+    <p data-i18n="intro.p">46 classic films, all from the Internet Archive (archive.org) and in the public domain — free to watch. Videos stream directly from the Internet Archive, not through this site's servers.</p>
   </section>
 
   <div class="toolbar">
@@ -73,14 +73,13 @@
 
 <script src="i18n.js"></script>
 <script>
-var CAT_KEYS = ["all", "Adventure", "Animation", "Comedy", "Drama", "Horror", "Mystery", "Noir", "Sci-Fi", "Chinese"];
+var CAT_KEYS = ["all", "Adventure", "Animation", "Comedy", "Drama", "Horror", "Mystery", "Noir", "Chinese"];
 function catLabel(key) { return t("cat." + key); }
 function yearLabel(y) { return currentLang === "zh" ? y + " 年" : String(y); }
 
 // 影片数据：标题、年份、分类、Internet Archive 直链、条目 id（用于海报与详情页）
 var FILMS = [
   { t: "Captain Kidd", y: 1945, c: "Adventure", u: "https://archive.org/download/captain-kidd-1945_202609/CaptainKidd_512kb.mp4", id: "captain-kidd-1945_202609" },
-  { t: "The Most Dangerous Game", y: 1932, c: "Adventure", u: "https://archive.org/download/TheMostDangerousGame/TheMostDangerousGame_512kb.mp4", id: "TheMostDangerousGame" },
   { t: "The Lost World", y: 1925, c: "Adventure", u: "https://archive.org/download/lost_world/lost_world_512kb.mp4", id: "lost_world" },
   { t: "The Iron Mask", y: 1929, c: "Adventure", u: "https://archive.org/download/iron_mask/iron_mask_512kb.mp4", id: "iron_mask" },
   { t: "Mr. Robinson Crusoe", y: 1932, c: "Adventure", u: "https://archive.org/download/mr_robinson_crusoe/video_512kb.mp4", id: "mr_robinson_crusoe" },
@@ -107,7 +106,6 @@ var FILMS = [
   { t: "The Phantom of the Opera", y: 1925, c: "Horror", u: "https://archive.org/download/ThePhantomoftheOpera/Phantom_of_the_Opera_512kb.mp4", id: "ThePhantomoftheOpera" },
   { t: "The Thirteenth Chair", y: 1929, c: "Mystery", u: "https://archive.org/download/the-thirteenth-chair_1929/the-thirteenth-chair_1929.mp4", id: "the-thirteenth-chair_1929" },
   { t: "D.O.A.", y: 1949, c: "Noir", u: "https://archive.org/download/7.3-d.-o.-a.-1949/7.3%20D.O.A.%C2%A0%281949%29%C2%A0.ia.mp4", id: "7.3-d.-o.-a.-1949" },
-  { t: "Teenagers from Outer Space", y: 1959, c: "Sci-Fi", u: "https://archive.org/download/teenagers_from_outerspace/Teenagers_from_Outer_Space_512kb.mp4", id: "teenagers_from_outerspace" },
   { t: "神女 The Goddess", y: 1934, c: "Chinese", u: "https://archive.org/download/the.-goddess.-1934/The%20Goddess%20%281934%29/mp4/The.Goddess.1934.mp4", id: "the.-goddess.-1934" },
   { t: "恋爱与义务 Love and Duty", y: 1931, c: "Chinese", u: "https://archive.org/download/love-and-duty-1931_202507/Love%20and%20Duty%20%281931%29.mp4", id: "love-and-duty-1931_202507" },
   { t: "红侠 Red Heroine", y: 1929, c: "Chinese", u: "https://archive.org/download/red-heroine-1929/Red%20Heroine%20%281929%29.mp4", id: "red-heroine-1929" },
@@ -115,7 +113,18 @@ var FILMS = [
   { t: "风云儿女 Children of Troubled Times", y: 1935, c: "Chinese", u: "https://archive.org/download/childrenoftroubledtimes/childrenoftroubledtimes.mp4", id: "childrenoftroubledtimes" },
   { t: "怕老婆 Poor Daddy", y: 1929, c: "Chinese", u: "https://archive.org/download/poor-daddy-1929-four-tl-soundtrack/Poor%20Daddy%20%281929%29%20%28FourTL%20Soundtrack%29.mp4", id: "poor-daddy-1929-four-tl-soundtrack" },
   { t: "小城之春 Spring in a Small Town", y: 1948, c: "Chinese", u: "https://archive.org/download/spring-in-a-small-town-chn/Spring%20in%20a%20Small%20Town%20%281948%29%20GBR%20BFI%20PAL%20DVD.mp4", id: "spring-in-a-small-town-chn" },
-  { t: "乌鸦与麻雀 Crows and Sparrows", y: 1949, c: "Chinese", u: "https://archive.org/download/crows-and-sparrows-chn/Crows%20and%20Sparrows%20%281949%29%20CHN%20Disk%20Kino%20Bluray.mp4", id: "crows-and-sparrows-chn" }
+  { t: "乌鸦与麻雀 Crows and Sparrows", y: 1949, c: "Chinese", u: "https://archive.org/download/crows-and-sparrows-chn/Crows%20and%20Sparrows%20%281949%29%20CHN%20Disk%20Kino%20Bluray.mp4", id: "crows-and-sparrows-chn" },
+  { t: "劳工之爱情 Laborer's Love", y: 1922, c: "Chinese", u: "https://archive.org/download/silent-zhi-guo-yuan-aka-romance-of-a-fruit-peddler/Zhi%20guo%20yuan%20AKA%20Romance%20of%20a%20Fruit%20Peddler.mp4", id: "silent-zhi-guo-yuan-aka-romance-of-a-fruit-peddler" },
+  { t: "马路天使 Street Angel", y: 1937, c: "Chinese", u: "https://archive.org/download/street_angel/street_angel.mp4", id: "street_angel" },
+  { t: "渔光曲 Song of the Fishermen", y: 1934, c: "Chinese", u: "https://archive.org/download/song_of_the_fishermen/song_of_the_fishermen_512kb.mp4", id: "song_of_the_fishermen" },
+  { t: "十字街头 Crossroads", y: 1937, c: "Chinese", u: "https://archive.org/download/shizijietou/crossroads_512kb.mp4", id: "shizijietou" },
+  { t: "夜半歌声 Song at Midnight", y: 1937, c: "Chinese", u: "https://archive.org/download/song_at_midnight/song_at_midnight_512kb.mp4", id: "song_at_midnight" },
+  { t: "铁扇公主 Princess Iron Fan", y: 1941, c: "Chinese", u: "https://archive.org/download/princess_iron_fan/princess_iron_fan_512kb.mp4", id: "princess_iron_fan" },
+  { t: "一江春水向东流（上） The Spring River Flows East Part 1", y: 1947, c: "Chinese", u: "https://archive.org/download/the_spring_river_flows_east-part1/the_spring_river_flows_east-part1_512kb.mp4", id: "the_spring_river_flows_east-part1" },
+  { t: "一江春水向东流（下） The Spring River Flows East Part 2", y: 1947, c: "Chinese", u: "https://archive.org/download/the_spring_river_flows_east-part2/the_spring_river_flows_east-part2_512kb.mp4", id: "the_spring_river_flows_east-part2" },
+  { t: "天明 Daybreak", y: 1933, c: "Chinese", u: "https://archive.org/download/chinesedaybreak/daybreak_512kb.mp4", id: "chinesedaybreak" },
+  { t: "盘丝洞 Cave of the Silken Web", y: 1927, c: "Chinese", u: "https://archive.org/download/caveof-1/CAVEOF~1.mp4", id: "caveof-1" },
+  { t: "一串珍珠 The Pearl Necklace", y: 1926, c: "Chinese", u: "https://archive.org/download/1926-the-pearl-necklace/1926-The_Pearl_Necklace.mp4", id: "1926-the-pearl-necklace" }
 ];
 
 var grid = document.getElementById("grid");
@@ -235,7 +244,7 @@ window.__onLangChange = function () {
   renderGrid();
 };
 
-// 支持直接打开某部影片：#watch-0 … #watch-36
+// 支持直接打开某部影片：#watch-0 … #watch-45
 (function () {
   var m = location.hash.match(/^#watch-(\d+)$/);
   if (m && FILMS[+m[1]]) openWatch(FILMS[+m[1]]);
